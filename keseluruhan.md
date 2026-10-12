@@ -1,4 +1,4 @@
-Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Takmir Masjid Baiturrohmah ", sebuah Organisasi pemakmuran masjid di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Takmir, 
+website Takmir modern, elegan, dan informatif untuk " Takmir Masjid Baiturrohmah ", sebuah Organisasi pemakmuran masjid di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Takmir, 
 buat image slider di bagian home page bagian header dengan image berikut : 
 https://github.com/virtueterna28/DKM/blob/main/1.png?raw=true
 https://github.com/virtueterna28/DKM/blob/main/2.png?raw=true
